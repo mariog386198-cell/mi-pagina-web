@@ -5,7 +5,7 @@ function saludar() {
 }
 
 function togglePdf(){
-    const visor = document.getElementById("visor.pdf");
+    const visor = document.getElementById("visor-pdf");
     if (visor.style.display === "none"){
         visor.style.display = "block";
     } else {
