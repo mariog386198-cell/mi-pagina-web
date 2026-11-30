@@ -9,6 +9,15 @@
         <h1>¡HOLA, MUNDO!</h1>
         <p>Esta es mi primer pagina</p>
         <button onclick="saludar()">Haz clic aqui</button>
-        <script src="script.js"></script>     
+        <script src="script.js"></script> 
+        
+
+        <button type="button" onclick="togglePdf()">Mostrar / Ocultar PRO_MG.pdf</button>
+        <div id="visor-pdf" style="display:none; margin-top: 16px">
+            <iframe src="manual/PRO_MG.pdf" width="100%" height="600px" title="Visor PRO_MG.pdf"></iframe>
+            <p><a href="manual/PRO_MG.pdf" target="_blank" rel="noopener"> Abrir PDF en pestaña nueva </a></p>
+        </div>
+
+        
     </body>
     </html>
