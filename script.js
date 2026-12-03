@@ -1,9 +1,8 @@
 
-c = variable
 
 
 function saludar() {
-    alert("Bienvenidoa a mi web ");
+    alert("Carga correcta ");
 }
 
 
